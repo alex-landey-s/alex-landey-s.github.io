@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>千度影院_私人影院点播系统_观影空间设计</title>
+<meta name="description" content="千度影院专注私人影院整体方案，提供点播系统、声学设计与影音空间定制，覆盖家庭影院、商务会所与影吧加盟，全国上门勘测安装调试。">
+<meta name="keywords" content="千度影院,私人影院,家庭影院,点播系统,观影空间">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.qianduinema.cn/">
+<meta property="og:title" content="千度影院_私人影院点播系统_观影空间设计">
+<meta property="og:description" content="千度影院专注私人影院整体方案，提供点播系统、声学设计与影音空间定制。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#1d4ed8;
+  --brand-deep:#15359b;
+  --brand-soft:#e6edff;
+  --accent:#f2733a;
+  --ink:#151a26;
+  --ink-2:#3b4356;
+  --ink-3:#6a7385;
+  --line:#dfe4f0;
+  --bg:#f5f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(21,34,72,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-deep)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(94%,var(--max));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:12px;top:12px}
+
+/* Header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--ink)}
+.logo .mark{
+  width:34px;height:34px;border-radius:9px;flex:none;
+  background:linear-gradient(140deg,var(--brand),#3b74f2 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800
+}
+.logo span.kw{color:var(--brand-deep)}
+nav.main ul{display:flex;list-style:none;margin:0;padding:0;gap:.25rem}
+nav.main a{padding:.5rem .8rem;border-radius:9px;color:var(--ink-2);font-size:.95rem;font-weight:600;display:block}
+nav.main a:hover,nav.main a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.searchbox{display:flex;align-items:center;gap:.35rem;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:.3rem .55rem}
+.searchbox input{border:0;background:transparent;font:inherit;font-size:.9rem;width:8.5rem;color:var(--ink);outline:none}
+.searchbox button{border:0;background:var(--brand);color:#fff;border-radius:8px;padding:.3rem .65rem;font-size:.85rem;cursor:pointer;font-weight:600}
+.searchbox button:hover{background:var(--brand-deep)}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .6rem;cursor:pointer;font-size:1.05rem;line-height:1;color:var(--ink)}
+.mobile-panel{display:none;border-top:1px solid var(--line);padding:.6rem 0 1rem}
+.mobile-panel.open{display:block}
+.mobile-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:.2rem}
+.mobile-panel a{display:block;padding:.6rem .4rem;border-radius:9px;color:var(--ink-2);font-weight:600}
+.mobile-panel a:hover{background:var(--brand-soft)}
+
+/* Hero */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 80% -10%,rgba(242,115,58,.20),transparent 60%),
+    radial-gradient(900px 400px at 10% 0%,rgba(29,78,216,.16),transparent 60%),
+    linear-gradient(180deg,#f7f9ff,#eef2fb);
+  border-bottom:1px solid var(--line);
+  padding:clamp(2.4rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.2rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;color:var(--brand-deep);background:#fff;border:1px solid var(--line);border-radius:999px;padding:.28rem .8rem}
+h1{font-size:clamp(1.75rem,4.2vw,2.9rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--brand-deep)}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.08rem);color:var(--ink-2);max-width:34rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.3rem}
+.btn{display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease}
+.btn.primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(29,78,216,.28)}
+.btn.primary:hover{background:var(--brand-deep);transform:translateY(-2px);color:#fff}
+.btn.ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn.ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:20px;box-shadow:var(--shadow);border:1px solid #fff}
+.hero-badge{
+  position:absolute;left:-.5rem;bottom:1rem;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:.6rem .9rem;box-shadow:var(--shadow);font-size:.85rem;font-weight:700;color:var(--ink-2)
+}
+.hero-badge b{display:block;font-size:1.15rem;color:var(--brand-deep)}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.1rem;text-align:center}
+.stat b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.3}
+.stat span{font-size:.85rem;color:var(--ink-3)}
+
+/* Sections */
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-head{max-width:46rem;margin-bottom:1.8rem}
+.section-head .tag{font-size:.8rem;font-weight:700;letter-spacing:.1em;color:var(--accent);text-transform:uppercase}
+h2{font-size:clamp(1.35rem,2.8vw,2rem);line-height:1.35;margin:.4rem 0 .6rem}
+.section-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.12rem;margin:.2rem 0 .5rem;line-height:1.45}
+
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c9d5f7}
+.card .body{padding:1.1rem 1.15rem 1.25rem}
+.card p{color:var(--ink-2);font-size:.94rem;margin:.3rem 0 0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+
+/* filter chips */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.4rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:.18s}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.empty-note{display:none;color:var(--ink-3);font-size:.92rem;margin-top:1rem}
+.empty-note.show{display:block}
+
+/* film card */
+.film .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e8edf9}
+.film .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s ease}
+.film:hover .thumb img{transform:scale(1.06)}
+.film .badge{position:absolute;top:.6rem;left:.6rem;background:rgba(21,26,38,.78);color:#fff;font-size:.75rem;padding:.2rem .55rem;border-radius:7px;backdrop-filter:blur(4px)}
+.film .meta{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.7rem}
+.pill{font-size:.75rem;background:var(--brand-soft);color:var(--brand-deep);border-radius:7px;padding:.15rem .55rem;font-weight:600}
+.pill.warm{background:#fff0e8;color:#b4521f}
+.actions{display:flex;align-items:center;gap:.5rem;margin-top:.9rem;flex-wrap:wrap}
+.act{border:1px solid var(--line);background:#fff;border-radius:9px;padding:.32rem .7rem;font-size:.82rem;font-weight:600;color:var(--ink-2);cursor:pointer;display:inline-flex;align-items:center;gap:.32rem;transition:.18s}
+.act:hover{border-color:var(--brand);color:var(--brand-deep);background:var(--brand-soft)}
+.act.liked{background:#ffe9ef;border-color:#f3b5c6;color:#c2185b}
+.act.saved{background:#fff3e0;border-color:#f5c98a;color:#a95a13}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.1rem;position:relative}
+.step::before{counter-increment:step;content:"0" counter(step);position:absolute;top:-.7rem;left:1rem;background:var(--brand);color:#fff;font-size:.78rem;font-weight:800;border-radius:8px;padding:.15rem .5rem}
+.step h3{margin-top:.5rem}
+.step p{color:var(--ink-2);font-size:.93rem;margin:.2rem 0 0}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:0;font:inherit;font-weight:700;color:var(--ink);padding:1rem 1.1rem;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.faq-q .ico{flex:none;color:var(--brand);font-weight:800;transition:transform .2s}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.95rem}
+.faq-item.open .faq-a{display:block}
+
+/* quote / CTA band */
+.band{background:linear-gradient(135deg,#15359b,#1d4ed8 55%,#2f6ae0);color:#eaf0ff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);position:relative;overflow:hidden}
+.band::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(242,115,58,.35);filter:blur(20px)}
+.band h2{color:#fff;margin-top:0}
+.band p{color:#cfdcff;max-width:40rem}
+.band .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.band .btn.ghost:hover{background:rgba(255,255,255,.14);color:#fff}
+.band .btn.primary{background:#fff;color:var(--brand-deep);box-shadow:none}
+.band .btn.primary:hover{background:#e8eeff;color:var(--brand-deep)}
+
+/* article list */
+.news{display:grid;gap:1rem}
+.news-item{display:grid;grid-template-columns:190px 1fr;gap:1.1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;transition:.2s}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-item img{border-radius:11px;aspect-ratio:4/3;object-fit:cover}
+.news-item time{font-size:.8rem;color:var(--ink-3);font-weight:600}
+.news-item p{margin:.3rem 0 .55rem;color:var(--ink-2);font-size:.94rem}
+.link-btn{background:none;border:0;color:var(--brand);font-weight:700;font-size:.88rem;cursor:pointer;padding:0}
+.link-btn:hover{text-decoration:underline}
+
+/* footer */
+footer.site{background:#101728;color:#c3cbe0;margin-top:2rem;padding:clamp(2rem,4vw,3rem) 0 1.2rem}
+footer.site a{color:#dde4f5}
+footer.site a:hover{color:#fff;text-decoration:underline}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:1.6rem}
+.foot-grid h4{color:#fff;font-size:.95rem;margin:0 0 .7rem;letter-spacing:.03em}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#8d99b4;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#151a26;color:#fff;padding:.7rem 1.2rem;border-radius:11px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:.25s;z-index:120;box-shadow:0 12px 30px rgba(0,0,0,.25)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(12,20,42,.6);display:none;place-items:center;z-index:130;padding:1rem}
+.modal.open{display:grid}
+.modal-box{background:#fff;border-radius:18px;max-width:34rem;width:100%;padding:1.5rem 1.5rem 1.3rem;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+.modal-box h3{margin-top:0}
+.modal-box p{color:var(--ink-2);font-size:.94rem}
+.modal-close{position:absolute;top:.7rem;right:.8rem;border:0;background:var(--bg);border-radius:9px;width:34px;height:34px;font-size:1.1rem;cursor:pointer;color:var(--ink-2)}
+.modal-close:hover{background:var(--brand-soft);color:var(--brand-deep)}
+.modal-box input,.modal-box textarea{width:100%;font:inherit;font-size:.93rem;border:1px solid var(--line);border-radius:10px;padding:.6rem .75rem;margin-bottom:.7rem;color:var(--ink);background:#fbfcff}
+.modal-box input:focus,.modal-box textarea:focus{outline:2px solid var(--brand);border-color:var(--brand)}
+
+.top-btn{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;box-shadow:0 10px 24px rgba(29,78,216,.35);
+  opacity:0;pointer-events:none;transition:.25s;z-index:90
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-deep)}
+
+/* responsive */
+@media (max-width:1024px){
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+  .hero-grid{grid-template-columns:1fr}
+  .hero-figure{order:-1}
+}
+@media (max-width:768px){
+  nav.main,.nav-tools .searchbox{display:none}
+  .burger{display:block}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .news-item{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-badge{position:static;margin-top:.8rem;display:inline-block}
+  section{padding:2rem 0}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  body{font-size:15px}
+  .hero-cta .btn{flex:1 1 auto;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap">
+    <div class="nav-bar">
+      <a class="logo" href="#top"><span class="mark">千度</span><span class="kw">千度影院</span></a>
+      <nav class="main" aria-label="主导航">
+        <ul>
+          <li><a href="#scheme">影音方案</a></li>
+          <li><a href="#collection">片库推荐</a></li>
+          <li><a href="#process">落地流程</a></li>
+          <li><a href="#scenes">适用场景</a></li>
+          <li><a href="#news">影院资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </nav>
+      <div class="nav-tools">
+        <div class="searchbox">
+          <label class="skip" for="siteSearch">搜索站内内容</label>
+          <input id="siteSearch" type="search" placeholder="搜索方案或片库" aria-label="搜索站内内容">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="mobilePanel" aria-label="展开导航菜单">☰</button>
+      </div>
+    </div>
+    <div class="mobile-panel" id="mobilePanel">
+      <ul>
+        <li><a href="#scheme">影音方案</a></li>
+        <li><a href="#collection">片库推荐</a></li>
+        <li><a href="#process">落地流程</a></li>
+        <li><a href="#scenes">适用场景</a></li>
+        <li><a href="#news">影院资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">私人影院 · 点播系统 · 声学空间</span>
+          <h1 id="heroTitle">千度影院：把一间<em>私人影院</em>做进你的生活半径里</h1>
+          <p class="lead">从房间勘测到银幕落成，千度影院提供点播系统、扬声器布置、隔音处理与内容运营的一体化服务。无论是客厅里的家庭影院，还是会所里的观影包厢，都能按实测数据定方案，而不是套模板。</p>
+          <div class="hero-cta">
+            <a class="btn primary" href="#scheme">查看影音方案</a>
+            <button class="btn ghost" type="button" id="openQuote">获取勘测报价</button>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=1000&q=70" alt="千度影院打造的私人观影空间，暗调室内配大画面银幕与环绕声场" loading="eager" width="1000" height="667">
+          <figcaption class="hero-badge">服务覆盖<b>128 座城市</b>上门勘测与调试</figcaption>
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>3800+</b><span>完成交付的影音空间</span></div>
+        <div class="stat"><b>24 小时</b><span>方案初稿响应时间</span></div>
+        <div class="stat"><b>7.1.4</b><span>主流环绕布局支持</span></div>
+        <div class="stat"><b>5 年</b><span>系统质保与远程诊断</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 方案 -->
+  <section id="scheme" aria-labelledby="schemeTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Scheme</span>
+        <h2 id="schemeTitle">三类常见千度影院方案，按房间条件匹配</h2>
+        <p>私人影院的效果取决于房间本身：层高、开间、窗位和墙面材质都会改变声学与画面。千度影院坚持先测后做，把方案拆成可执行的模块，让预算花在真正影响观感的位置。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1586899028174-e7098604235b?auto=format&fit=crop&w=800&q=70" alt="千度影院家庭影院方案：客厅暗调墙面对应投影银幕与后排沙发" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>客厅家庭影院</h3>
+            <p>适合 18—35 ㎡ 的客厅或独立视听间，采用隐藏式投影幕与定焦短焦光机，白天可正常观影，夜间一键进入影院模式。千度影院为这类空间配置声学处理板与遮光方案，兼顾居家美观。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="千度影院商务会所包厢点播系统，成排座椅与侧墙氛围灯" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>会所与商务包厢</h3>
+            <p>面向影吧、酒店包间与企业接待场景，千度影院的点播系统支持多包厢统一排片、会员扫码点播与消费记录汇总，单机可管理数十间房的排片与设备状态，降低门店日常运维负担。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="千度影院专业级视听室，环绕扬声器与吸音墙面布局" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>专业级私人视听室</h3>
+            <p>为对音画有更高要求的用户而设，千度影院按房间长宽比做低频驻波计算，配合 7.1.4 全景声与校准麦克风，交付前完成声压、延时与相位复核，让每一排座位都有合格听感。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 片库 -->
+  <section id="collection" aria-labelledby="collectionTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Library</span>
+        <h2 id="collectionTitle">千度影院片库主题与内容运营建议</h2>
+        <p>设备决定上限，内容决定人气。千度影院每个影音空间都会配置一份主题化片库清单，按客群与时段编排，点一下标签即可筛选，便于门店做排片与活动主题。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="片库主题筛选">
+        <button class="chip active" type="button" data-filter="all">全部</button>
+        <button class="chip" type="button" data-filter="亲子">亲子</button>
+        <button class="chip" type="button" data-filter="科幻">科幻</button>
+        <button class="chip" type="button" data-filter="华语">华语</button>
+        <button class="chip" type="button" data-filter="纪录片">纪录片</button>
+      </div>
+      <div class="grid-3" id="filmGrid">
+        <article class="card film" data-cat="科幻">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="千度影院科幻主题片单推荐，深空场景画面用于测试影院对比度" loading="lazy" width="800" height="500"><span class="badge">科幻</span></div>
+          <div class="body">
+            <h3>深空叙事 · 高对比度测试组</h3>
+            <p>暗场占比高的影片最适合检验投影黑位与暗部层次，也是千度影院交付验收时常用的片单之一，用于确认银幕均匀度与抗光幕增益。</p>
+            <div class="meta"><span class="pill">4K HDR</span><span class="pill warm">验收片单</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="126">👍 赞 <span>126</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film" data-cat="亲子">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="千度影院亲子观影主题片单，明亮画面适合儿童观众" loading="lazy" width="800" height="500"><span class="badge">亲子</span></div>
+          <div class="body">
+            <h3>亲子观影 · 低疲劳护眼组</h3>
+            <p>面向家庭晚间时段，千度影院建议该组采用较低亮度模式与柔和环绕音量，配合座椅收纳与儿童安全边角处理，家长更放心。</p>
+            <div class="meta"><span class="pill">护眼模式</span><span class="pill warm">家庭时段</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="88">👍 赞 <span>88</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film" data-cat="华语">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="千度影院华语电影主题片库，人物特写画面细节丰富" loading="lazy" width="800" height="500"><span class="badge">华语</span></div>
+          <div class="body">
+            <h3>华语经典 · 人声对白组</h3>
+            <p>以对白与配乐为主的影片，能直观检验中置声道清晰度。千度影院在调试时会用这一组确认人声定位是否落在银幕正中。</p>
+            <div class="meta"><span class="pill">中置校准</span><span class="pill warm">会员高频</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="204">👍 赞 <span>204</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card film" data-cat="纪录片">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=800&q=70" alt="千度影院纪录片主题片库，自然环境画面用于色彩还原评估" loading="lazy" width="800" height="500"><span class="badge">纪录片</span></div>
+          <div class="body">
+            <h3>自然纪录 · 色彩还原组</h3>
+            <p>植被与天空的大面积色彩展示，适合校准投影色温与饱和度。千度影院常把这一组安排在系统更新后做色彩复位校验。</p>
+            <div class="meta"><span class="pill">色彩校准</span><span class="pill warm">慢节奏</span></div>
+            <div class="actions">
+              <button class="act like" type="button" data-count="57">👍 赞 <span>57</span></button>
+              <button class="act save" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">当前筛选条件下暂无匹配主题，试试切换其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 流程 -->
+  <section id="process" aria-labelledby="processTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Process</span>
+        <h2 id="processTitle">千度影院四步落地流程</h2>
+        <p>从第一次沟通到系统交付，每一步都有明确交付物，避免“装完再改”的反复返工。千度影院项目经理会在关键节点与你确认图纸与预算。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>房间勘测</h3>
+          <p>记录长宽高、梁柱位置、门窗朝向与承重，拍摄现场照片并测量环境噪声，形成基础声学数据表。</p>
+        </div>
+        <div class="step">
+          <h3>方案设计</h3>
+          <p>输出银幕尺寸建议、扬声器点位图、机柜走向与声学材料清单，同时给出两档预算对比，标注取舍点。</p>
+        </div>
+        <div class="step">
+          <h3>施工与集成</h3>
+          <p>线材预埋、隔音封堵、设备上墙与点播系统部署同步推进，项目经理按日同步进度与隐蔽工程照片。</p>
+        </div>
+        <div class="step">
+          <h3>调试与交付</h3>
+          <p>完成声压校准、延时对齐与画面几何校正，出具调试报告，并对使用人做一次完整操作培训。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 场景 -->
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Scenes</span>
+        <h2 id="scenesTitle">这些空间正在使用千度影院系统</h2>
+        <p>不同场景对声音与画面的侧重并不相同。千度影院在方案阶段就与使用方确认运营节奏，再决定设备选型与内容策略。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="千度影院服务的影吧包厢，双人沙发与独立点播屏" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>城市影吧与社交观影</h3>
+            <p>门店最关心的是翻台效率与点播稳定。千度影院为其配置本地缓存节点，热门影片预加载，打开即播；扫码点播后自动关联包厢与计费，前台只处理异常单据。同时支持按周更换主题片单，配合门店做节点营销。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="千度影院企业接待视听空间，会议室兼作观影与演示用途" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>企业接待与多功能空间</h3>
+            <p>不少公司希望同一间房既用于产品演示又能做影片放映。千度影院采用双模式切换，会议模式自动提亮画面、切换有线信号与麦克风通道；观影模式则一键回落至影院预设，省去每次重新设置的时间。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1586899028174-e7098604235b?auto=format&fit=crop&w=800&q=70" alt="千度影院高端住宅视听室，暗色吸音墙与嵌入式灯带" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>高端住宅定制影院</h3>
+            <p>住宅项目更关注隐蔽性与邻里影响。千度影院在墙体与天花做浮筑与减振处理，管道穿墙处填充密封材料，并控制低音炮的开启频段，减少向楼下传递的低频能量，让深夜观影也不打扰他人。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=800&q=70" alt="千度影院改造的老房视听空间，木质饰面配合隐藏幕布" loading="lazy" width="800" height="500">
+          <div class="body">
+            <h3>旧房改造与轻量升级</h3>
+            <p>对已有装修的房间，千度影院提供明装线槽与无线后环绕的折中方案，尽量不破坏原有墙地面。系统沿用现有网络与电源回路，分期实施，先把画面和主声道做到位，再逐步补齐全景声。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Insight</span>
+        <h2 id="newsTitle">千度影院行业观察与选购解析</h2>
+        <p>整理影音行业近期的变化与常见疑问，帮助你在预算范围内做出更清晰的判断。以下内容供方案沟通前参考。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="千度影院行业观察配图，投影光机与银幕距离示意场景" loading="lazy" width="600" height="450">
+          <div>
+            <time datetime="2026-11-26">2026-11-26</time>
+            <h3>短焦光机普及后，私人影院还值得做遮光吗</h3>
+            <p>抗光幕与高增益幕布让白天观影成为可能，但环境光仍会影响暗部层次。千度影院的实测结论是：客厅场景保留一层可控遮光仍更稳妥，尤其在白天使用频率较高的情况下。遮光成本低，却能明显提升整体观感。</p>
+            <button class="link-btn" type="button" data-toast="文章已收藏到阅读清单">收藏这篇</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="千度影院行业观察配图，观众在影院中观看放映" loading="lazy" width="600" height="450">
+          <div>
+            <time datetime="2026-11-12">2026-11-12</time>
+            <h3>点播内容正版化：影吧运营者最该关注的三件事</h3>
+            <p>片库来源、播放日志与会员数据，是门店合规经营的基础。千度影院在系统部署时会保留完整的播放记录与授权清单，便于门店在检查时快速核对，也让会员在纠纷时有据可查。</p>
+            <button class="link-btn" type="button" data-toast="文章已收藏到阅读清单">收藏这篇</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=600&q=70" alt="千度影院行业观察配图，声学吸音材料与墙面结构" loading="lazy" width="600" height="450">
+          <div>
+            <time datetime="2026-10-29">2026-10-29</time>
+            <h3>隔音与吸音不是一回事，装修顺序错了很麻烦</h3>
+            <p>隔音解决的是“传到外面”，吸音解决的是“房间里的回声”。千度影院建议先做结构与缝洞处理，再谈吸音板布置，否则后期补做往往要拆改墙面。这一步关系到预算分配，也决定最终听感是否干净。</p>
+            <button class="link-btn" type="button" data-toast="文章已收藏到阅读清单">收藏这篇</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="band">
+        <h2 id="ctaTitle">先聊房间，再聊设备</h2>
+        <p>把你家的长宽高、层高和窗户位置发给我们，千度影院会在 24 小时内给出一版免费的初步方案与预算区间，包含银幕尺寸建议与扬声器点位说明。你也可以直接预约上门勘测，由项目经理现场确认。</p>
+        <div class="hero-cta">
+          <button class="btn primary" type="button" id="openQuote2">预约免费初案</button>
+          <button class="btn ghost" type="button" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faqTitle">关于千度影院的常见问题</h2>
+        <p>以下是咨询中被问到最多的问题，若仍有疑问可通过页面表单留言，我们会按预约顺序回电说明。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">一套家庭影院大概需要多大面积？<span class="ico">+</span></button>
+          <div class="faq-a">千度影院建议投距与观看距离匹配后，再确定房间面积。一般 15 ㎡ 以上即可成立独立视听空间，18—30 ㎡ 的舒适度更好。若房间不足，可采用短焦光机加紧凑环绕布局，保证画面尺寸不打折。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">千度影院点播系统支持哪些片源接入方式？<span class="ico">+</span></button>
+          <div class="faq-a">系统支持本地存储、局域网点播与授权内容库三种接入方式，终端可统一管理播放列表与权限。门店场景下还能按包厢分组，设置不同的会员等级与点播时间段，方便做差异化定价。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">装修已经完成，还能加装私人影院吗？<span class="ico">+</span></button>
+          <div class="faq-a">可以。千度影院针对已装修空间提供明装方案与无线后环绕选择，线材走踢脚线与顶角线槽，尽量避免破坏原有饰面。若墙面条件受限，我们也会推荐可拆卸幕布与吸顶扬声器组合。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">交付后出现问题，服务如何响应？<span class="ico">+</span></button>
+          <div class="faq-a">千度影院提供五年系统质保，含远程诊断与上门服务。系统支持设备状态回传，常见问题可由工程师远程排查；需现场处理时，按城市划分的服务网点安排上门，重大故障优先处理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">能不能只看一整天的片子，会有内容更新吗？<span class="ico">+</span></button>
+          <div class="faq-a">内容按需更新。千度影院每月提供主题片单建议，门店可按客群替换；个人家庭用户则可自行导入已购内容，系统支持海报墙自动识别与分类，避免手动整理目录。</div>
+        </div>
+      </div>
+      <p style="margin-top:1.4rem;color:var(--ink-3);font-size:.9rem">还有其他问题？<button class="link-btn" type="button" id="reportBtn">点此提交反馈</button></p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>千度影院</h4>
+        <p style="font-size:.9rem;color:#a9b4cc;margin:0 0 .6rem">提供私人影院方案设计、点播系统集成与影音空间施工调试服务，让每个房间都有合适的声音与画面。</p>
+        <p style="font-size:.88rem;color:#8d99b4;margin:0">服务时间：周一至周日 09:00–21:00</p>
+      </div>
+      <div>
+        <h4>方案导航</h4>
+        <ul>
+          <li><a href="#scheme">客厅家庭影院</a></li>
+          <li><a href="#scheme">会所商务包厢</a></li>
+          <li><a href="#scheme">专业视听室</a></li>
+          <li><a href="#scenes">旧房改造升级</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容与支持</h4>
+        <ul>
+          <li><a href="#collection">主题片库</a></li>
+          <li><a href="#process">交付流程</a></li>
+          <li><a href="#news">行业观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系千度影院</h4>
+        <ul>
+          <li>方案咨询：400-000-1234</li>
+          <li>售后支持：service@qianduinema.cn</li>
+          <li>合作与加盟：join@qianduinema.cn</li>
+          <li>地址：城市影音服务中心（可预约到店体验）</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 千度影院 版权所有 · 私人影院整体解决方案</span>
+      <span>本页图片来自第三方图库，仅作场景示意</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" type="button" id="topBtn" aria-label="回到页面顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="quoteModal" role="dialog" aria-modal="true" aria-labelledby="quoteTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" id="closeModal" aria-label="关闭弹窗">✕</button>
+    <h3 id="quoteTitle">预约千度影院免费初案</h3>
+    <p>填写房间信息，我们会在 24 小时内联系你确认需求。信息仅用于方案沟通。</p>
+    <form id="quoteForm">
+      <label class="skip" for="qName">姓名</label>
+      <input id="qName" type="text" placeholder="您的称呼" required>
+      <label class="skip" for="qPhone">联系电话</label>
+      <input id="qPhone" type="tel" placeholder="手机号码" required>
+      <label class="skip" for="qNote">房间情况</label>
+      <textarea id="qNote" rows="3" placeholder="例如：客厅 5.2 米 × 3.6 米，层高 2.7 米，有落地窗"></textarea>
+      <button class="btn primary" type="submit" style="width:100%">提交预约</button>
+    </form>
+  </div>
+</div>
+
+<div class="modal" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal-box">
+    <button class="modal-close" type="button" id="closeReport" aria-label="关闭弹窗">✕</button>
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>发现页面信息有误或希望补充内容，请告诉我们。</p>
+    <form id="reportForm">
+      <label class="skip" for="rText">反馈内容</label>
+      <textarea id="rText" rows="4" placeholder="请描述你遇到的问题或建议" required></textarea>
+      <button class="btn primary" type="submit" style="width:100%">提交反馈</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"千度影院",
+  "alternateName":"千度影院私人影院方案",
+  "url":"https://www.qianduinema.cn/",
+  "description":"千度影院提供私人影院方案设计、点播系统集成与影音空间施工调试服务。",
+  "telephone":"400-000-1234",
+  "email":"service@qianduinema.cn",
+  "areaServed":"中国",
+  "foundingDate":"2014",
+  "knowsAbout":["私人影院","家庭影院","点播系统","声学设计"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"customer service",
+    "telephone":"400-000-1234",
+    "availableLanguage":["zh-CN"]
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"千度影院",
+  "url":"https://www.qianduinema.cn/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.qianduinema.cn/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl=document.getElementById('toast'), toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* mobile nav */
+  var burger=document.getElementById('burger'), panel=document.getElementById('mobilePanel');
+  burger.addEventListener('click',function(){
+    var open=panel.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  panel.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      panel.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    }
+  });
+
+  /* search */
+  var searchInput=document.getElementById('siteSearch');
+  function doSearch(){
+    var q=(searchInput.value||'').trim();
+    if(!q){toast('请输入要搜索的关键词，例如：家庭影院');return;}
+    var hit=Array.prototype.slice.call(document.querySelectorAll('main h2, main h3')).filter(function(h){
+      return h.textContent.indexOf(q)>-1;
+    });
+    if(hit.length){
+      hit[0].scrollIntoView({behavior:'smooth',block:'center'});
+      toast('找到 '+hit.length+' 处相关内容，已定位到第一处');
+    }else{
+      toast('未找到“'+q+'”相关内容，可尝试“影院”“点播”“声学”');
+    }
+  }
+  document.getElementById('searchBtn').addEventListener('click',doSearch);
+  searchInput.addEventListener('keydown',function(e){ if(e.key==='Enter'){doSearch();} });
+
+  /* filter */
+  var chips=document.querySelectorAll('#filters .chip');
+  var films=document.querySelectorAll('#filmGrid .film');
+  var emptyNote=document.getElementById('emptyNote');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter'), shown=0;
+      films.forEach(function(card){
+        var ok=(f==='all'||card.getAttribute('data-cat')===f);
+        card.style.display=ok?'':'none';
+        if(ok){shown++;}
+      });
+      emptyNote.classList.toggle('show',shown===0);
+    });
+  });
+
+  /* like / save */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var span=btn.querySelector('span'), liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.getAttribute('data-count'),10);
+      var cur=parseInt(span.textContent,10);
+      span.textContent=liked?(cur+1):(cur-1);
+      btn.setAttribute('aria-pressed',liked?'true':'false');
+      toast(liked?'已点赞这一主题片单':'已取消点赞');
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.innerHTML=saved?'★ 已收藏':'☆ 收藏';
+      btn.setAttribute('aria-pressed',saved?'true':'false');
+      toast(saved?'已加入收藏清单':'已移出收藏清单');
+    });
+  });
+
+  /* faq */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* modal */
+  var quoteModal=document.getElementById('quoteModal');
+  function openQuote(){quoteModal.classList.add('open');document.getElementById('qName').focus();}
+  function closeQuote(){quoteModal.classList.remove('open');}
+  document.getElementById('openQuote').addEventListener('click',openQuote);
+  document.getElementById('openQuote2').addEventListener('click',openQuote);
+  document.getElementById('closeModal').addEventListener('click',closeQuote);
+  quoteModal.addEventListener('click',function(e){if(e.target===quoteModal){closeQuote();}});
+  document.getElementById('quoteForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    closeQuote();
+    this.reset();
+    toast('预约已提交，千度影院将在 24 小时内联系你');
+  });
+
+  var reportModal=document.getElementById('reportModal');
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    reportModal.classList.add('open');
+    document.getElementById('rText').focus();
+  });
+  document.getElementById('closeReport').addEventListener('click',function(){reportModal.classList.remove('open');});
+  reportModal.addEventListener('click',function(e){if(e.target===reportModal){reportModal.classList.remove('open');}});
+  document.getElementById('reportForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    reportModal.classList.remove('open');
+    this.reset();
+    toast('反馈已收到，感谢你的帮助');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      quoteModal.classList.remove('open');
+      reportModal.classList.remove('open');
+    }
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('页面链接已复制');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');toast('页面链接已复制');}catch(err){toast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* news toast */
+  document.querySelectorAll('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click',function(){toast(btn.getAttribute('data-toast'));});
+  });
+
+  /* back to top */
+  var topBtn=document.getElementById('topBtn');
+  window.addEventListener('scroll',function(){
+    topBtn.classList.toggle('show',window.scrollY>560);
+  },{passive:true});
+  topBtn.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
